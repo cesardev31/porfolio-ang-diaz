@@ -1,0 +1,36 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <!-- Gradiente dorado -->
+        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
+        </linearGradient>
+
+        <!-- Gradiente púrpura para el fondo -->
+        <radialGradient id="purpleGradient" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:0.8" />
+            <stop offset="100%" style="stop-color:#5B21B6;stop-opacity:1" />
+        </radialGradient>
+    </defs>
+
+    <!-- Fondo circular -->
+    <circle cx="32" cy="32" r="30" fill="url(#purpleGradient)" stroke="url(#goldGradient)" stroke-width="2" />
+
+    <!-- Letra A -->
+    <path d="M 20 45 L 24 30 L 28 45 M 22 40 L 26 40" fill="none" stroke="url(#goldGradient)" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Letra D -->
+    <path d="M 36 30 L 36 45 M 36 30 C 42 30 45 33 45 37.5 C 45 42 42 45 36 45" fill="none" stroke="url(#goldGradient)"
+        stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Elementos decorativos - pequeñas estrellas -->
+    <circle cx="18" cy="20" r="1" fill="url(#goldGradient)" opacity="0.7" />
+    <circle cx="46" cy="22" r="1" fill="url(#goldGradient)" opacity="0.7" />
+    <circle cx="50" cy="48" r="1" fill="url(#goldGradient)" opacity="0.7" />
+    <circle cx="14" cy="50" r="1" fill="url(#goldGradient)" opacity="0.7" />
+
+    <!-- Punto de acento -->
+    <circle cx="32" cy="20" r="2" fill="url(#goldGradient)" opacity="0.8" />
+</svg>
